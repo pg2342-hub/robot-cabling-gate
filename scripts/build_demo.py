@@ -118,7 +118,7 @@ font-size:13px}
 .tl .go{fill:var(--green)}
 .tl .nogo{fill:var(--ink)}
 .tl .partial{fill:var(--paper);stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 2.5}
-.tl .chip{font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.04em}
+.tl .chip{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.04em}
 .tl .chip.on-dark{fill:var(--paper)}
 .tl .chip.on-light{fill:var(--ink)}
 .tl .bar{fill:var(--green)}
