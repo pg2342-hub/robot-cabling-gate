@@ -63,7 +63,7 @@ CSS = """
 .head h1{margin:40px 0 14px}
 .head .lead{max-width:42em}
 /* verdict: one row per gate, one square per shift, note or week */
-.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden}
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
 .vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;
 border-bottom:1px solid var(--rule)}
 .vhead h2{all:unset;font:400 22px/1.2 var(--serif)}
@@ -101,7 +101,7 @@ font-size:13px}
 .legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
 .legend .part{border:1.5px dashed var(--ink)}
 /* the signature: the stage timeline, shift by shift */
-.tl{margin:20px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:20px 24px 18px}
+.tl{margin:20px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 24px 18px}
 .tl-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin:0 0 6px}
 .tl-head h2{all:unset;font:400 22px/1.2 var(--serif)}
 .tl-head p{margin:0;color:var(--ink-2);font-size:15px;max-width:46em}
@@ -149,7 +149,7 @@ border-bottom:1px solid var(--rule-soft)}
 .note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
 .point{font-size:17px;max-width:40em;margin:0}
 .rule3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 8px}
-.rule3 div{border:1px solid var(--rule);border-radius:16px;padding:16px 18px;background:#fbfaf6;font-size:14.5px}
+.rule3 div{border:1px solid var(--rule);border-radius:16px;padding:16px 18px;background:#f7f7f5;font-size:14.5px}
 .rule3 div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .rule3 h3{margin:0 0 6px;font:400 19px/1.25 var(--serif)}
 .rule3 p{margin:0;opacity:.9}
@@ -161,13 +161,13 @@ td.w{white-space:normal}
 .shifts td.c,.shifts th.c{text-align:center}
 .shifts .miss{text-decoration:underline;text-underline-offset:3px;font-weight:500}
 .weeks{display:grid;gap:12px}
-.week{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:18px 22px}
+.week{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 22px}
 .week h3{margin:0 0 8px;font:400 19px/1.3 var(--serif)}
 .week p{margin:0 0 10px;font-size:15px;max-width:46em}
 .week .sent{margin:0;font:400 12.5px/1.4 var(--mono);color:var(--ink-2)}
 .week .sent b{color:var(--green);font-weight:500}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
-.stats div{border:1px solid var(--rule);border-radius:16px;padding:14px 18px;background:#fbfaf6;font-size:13.5px;
+.stats div{border:1px solid var(--rule);border-radius:16px;padding:14px 18px;background:#f7f7f5;font-size:13.5px;
 color:var(--ink-2)}
 .stats b{display:block;font:400 26px/1.15 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}
 @media (max-width:1000px){
